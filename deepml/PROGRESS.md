@@ -16,3 +16,4 @@ Format: `- [x] #<id> Problem Name (Difficulty) - Category - https://www.deep-ml.
 
 - [x] #1 Matrix-Vector Dot Product (Easy) - Linear Algebra - https://www.deep-ml.com/problems/1
 - [x] #2 Transpose of a Matrix (Easy) - Linear Algebra - https://www.deep-ml.com/problems/2
+- [x] #3 Reshape Matrix (Easy) - Linear Algebra - https://www.deep-ml.com/problems/3

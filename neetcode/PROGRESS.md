@@ -9,8 +9,8 @@ Format: `- [ ] Problem Name (Difficulty) - LeetCode link`
 - [x] Valid Anagram (Easy) - https://leetcode.com/problems/valid-anagram/
 - [x] Two Sum (Easy) - https://leetcode.com/problems/two-sum/
 - [x] Group Anagrams (Medium) - https://leetcode.com/problems/group-anagrams/
-- [ ] Top K Frequent Elements (Medium) - https://leetcode.com/problems/top-k-frequent-elements/
-- [ ] Product of Array Except Self (Medium) - https://leetcode.com/problems/product-of-array-except-self/
+- [x] Top K Frequent Elements (Medium) - https://leetcode.com/problems/top-k-frequent-elements/
+- [x] Product of Array Except Self (Medium) - https://leetcode.com/problems/product-of-array-except-self/
 - [ ] Valid Sudoku (Medium) - https://leetcode.com/problems/valid-sudoku/
 - [ ] Longest Consecutive Sequence (Medium) - https://leetcode.com/problems/longest-consecutive-sequence/
 - [ ] Encode and Decode Strings (Medium) - https://leetcode.com/problems/encode-and-decode-strings/
